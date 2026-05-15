@@ -1,0 +1,35 @@
+  
+ .main{
+  display: flex;
+  justify-content: space-between;
+   align-items: center;
+   
+ }
+/* 
+ justyfy content main axis ke around kaam karte hai
+ main axis decide kon karega aapka flex directio
+ align items cross axis ke around kaam karta hai  */
+
+ 
+ /* .main div {
+  width: 70px;
+  height: 70px;
+} */
+
+  .logo{
+      background-color: rgb(255, 0, 21);
+       
+
+  }
+  
+.container{
+
+display: flex;
+flex-direction: row;
+
+}
+
+.image{
+   display: flex;
+   margin-right: 20px;
+  }
